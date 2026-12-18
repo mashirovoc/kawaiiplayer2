@@ -1,0 +1,2 @@
+dev/vendor/mpv/libmpv-2.dll filter=lfs diff=lfs merge=lfs -text
+fonts/LINE_Seed_TW.zip filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<title>og card</title>
+<style>
+  @font-face { font-family: "LINE Seed JP"; font-weight: 700; src: url("../src/assets/fonts/LINESeedJP-Bold.woff2") format("woff2"); }
+  @font-face { font-family: "LINE Seed JP"; font-weight: 400; src: url("../src/assets/fonts/LINESeedJP-Regular.woff2") format("woff2"); }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    position: relative;
+    font-family: "LINE Seed JP", sans-serif;
+    color: #1d2f55;
+    background:
+      radial-gradient(520px 420px at 78% 38%, #fff6fb 0%, rgba(255, 246, 251, 0) 70%),
+      linear-gradient(135deg, #bfe7fb 0%, #d9ddff 52%, #ffd5e8 100%);
+  }
+  /* きらきらと、ふわふわの丸 */
+  .dot { position: absolute; border-radius: 50%; background: #fff; opacity: 0.75; }
+  .spark { position: absolute; width: 26px; height: 26px; background: #fff; opacity: 0.95;
+    clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); }
+  .heart { position: absolute; width: 34px; height: 30px; background: #ff9cc7; opacity: 0.9;
+    clip-path: path("M17 30 C 2 18, -4 6, 6 2 C 11 0, 15 3, 17 7 C 19 3, 23 0, 28 2 C 38 6, 32 18, 17 30 Z"); }
+  .char { position: absolute; right: -40px; bottom: -70px; height: 700px; z-index: 2; }
+  .copy { position: absolute; left: 72px; top: 64px; z-index: 3; }
+  .brand { display: flex; align-items: center; gap: 16px; font-weight: 700; font-size: 34px; letter-spacing: -0.01em; }
+  .brand img { width: 56px; height: 56px; border-radius: 14px; box-shadow: 0 4px 14px rgba(29, 47, 85, 0.18); }
+  h1 { margin-top: 64px; font-weight: 700; font-size: 116px; line-height: 1.14; letter-spacing: 0; color: #1d2f55; text-shadow: 0 5px 0 #ffffff; }
+  .pill { display: inline-block; margin-top: 30px; padding: 14px 30px; border-radius: 999px; background: #1b99d9; color: #fff; font-weight: 700; font-size: 32px; box-shadow: 0 6px 0 #14739f; }
+  .mini { position: absolute; left: 520px; bottom: 56px; z-index: 3; width: 330px; border-radius: 14px; box-shadow: 0 12px 30px rgba(29, 47, 85, 0.28); transform: rotate(-4deg); }
+</style>
+</head>
+<body>
+  <div class="dot" style="left: 470px; top: 70px; width: 90px; height: 90px"></div>
+  <div class="dot" style="left: 640px; top: 150px; width: 36px; height: 36px"></div>
+  <div class="dot" style="left: 360px; top: 520px; width: 60px; height: 60px"></div>
+  <div class="dot" style="left: 1010px; top: 40px; width: 64px; height: 64px"></div>
+  <div class="spark" style="left: 560px; top: 250px"></div>
+  <div class="spark" style="left: 905px; top: 96px; width: 40px; height: 40px"></div>
+  <div class="spark" style="left: 90px; top: 440px; width: 20px; height: 20px"></div>
+  <div class="spark" style="left: 1100px; top: 330px; width: 22px; height: 22px"></div>
+  <div class="heart" style="left: 460px; top: 330px"></div>
+  <div class="heart" style="left: 1090px; top: 520px; width: 26px; height: 23px"></div>
+
+  <img class="char" src="../src/assets/hero-character.png" alt="" />
+  <div class="copy">
+    <div class="brand"><img src="../../dev/assets/icon.png" alt="" />kawaiiplayer2</div>
+    <h1>かわいくて、<br />軽い。</h1>
+    <div class="pill">音楽・動画プレイヤー</div>
+  </div>
+  <img class="mini" src="../src/assets/shots/mini-en.png" alt="" />
+</body>
+</html>

@@ -1,0 +1,27 @@
+[workspace]
+resolver = "2"
+members = ["crates/app", "crates/core", "crates/player", "crates/library", "crates/platform"]
+
+[workspace.package]
+edition = "2021"
+version = "0.2.1"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+tracing = "0.1"
+kp-core = { path = "crates/core" }
+kp-player = { path = "crates/player" }
+kp-library = { path = "crates/library" }
+kp-platform = { path = "crates/platform" }
+
+[profile.dev.package."*"]
+opt-level = 1
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+strip = true
+panic = "abort"
+opt-level = 3

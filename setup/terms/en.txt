@@ -1,0 +1,21 @@
+■ Introduction
+These Terms of Use set out the conditions for using the music and video player "kawaiiplayer2" (the "Software") provided by mashiro3 (the "Author"). By installing the Software, you agree to these terms.
+
+■ Use of the Software
+The Software plays and manages music and video files.
+The copyright and other rights in the files you play belong to their respective owners. Use only files that you have obtained and are allowed to use lawfully.
+Except where permitted by law, you may not redistribute or sell all or part of the Software without the Author's permission.
+
+■ Personal information and data
+The Software does not send your usage data or personal information to the Author or to any external server.
+However, if you turn on "Discord activity" in the settings, the title of what is playing is shown on Discord. If you play a URL or a channel list (M3U), the Software connects to the server at that URL.
+Settings, the library and caches are stored on your PC in %APPDATA%\mplayer and %LOCALAPPDATA%\mplayer. When you uninstall, you can choose whether to delete them.
+
+■ No warranty and disclaimer
+The Software is provided "as is". The Author does not guarantee that it works correctly, is fit for a particular purpose, or is free of defects. To the extent permitted by law, the Author is not liable for any damage caused by using, or being unable to use, the Software.
+
+■ Third-party software
+The Software includes open-source software such as mpv (libmpv) and FFmpeg, and the fonts LINE Seed JP / KR / TW and Noto Sans SC (SIL Open Font License 1.1). These are subject to their own licenses. The full text of the font licenses is in the assets\fonts folder of the install location.
+
+■ Changes and contact
+These terms may be changed as needed. For inquiries, please visit https://mashiro3.com.
