@@ -1,5 +1,13 @@
 # kawaiiplayer2
 
+かわいい音楽プレイヤー。ネイティブ UI と libmpv を組み合わせた Windows 向けアプリケーション。
+
+**Rust · GPUI · libmpv**
+
+[公式サイト / Web](https://kawaiiplayer2.mashiro3.com/)
+
+---
+
 spec.md の M1〜M3 (音楽プレイヤー) を実装したもの。Rust + GPUI (gpui-kit 0.12) + libmpv。
 
 ## フォルダ
